@@ -1,0 +1,21 @@
+# Python 依赖和环境
+*.pyc
+__pycache__/
+venv/
+.env
+
+# 数据处理文件 (如果太大了可以不上传)
+all_stocks_5yr.csv
+
+# 机器学习模型和缓存 (如果文件太大，最好不上传)
+pretrained_state.pth
+pretrained_scaler.pkl
+
+# Node.js / Vue 依赖
+/node_modules
+/frontend/node_modules
+/frontend/dist
+
+# IDE/系统文件
+.DS_Store
+.vscode
